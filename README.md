@@ -4,6 +4,16 @@
 
 <!-- TODO: Add the abstract here. -->
 
+<p align="center">
+  <img src="assets/HNDiff_teaser.png" alt="Overview of the proposed HNDiff framework" width="100%">
+</p>
+<p align="center"><em>Overview of the proposed HNDiff framework.</em></p>
+
+<p align="center">
+  <img src="assets/HNDiff_viz.png" alt="Visual comparison of image dehazing results" width="100%">
+</p>
+<p align="center"><em>Visual comparison of image dehazing results. HNDiff produces clearer images with improved detail restoration.</em></p>
+
 ## Dataset Preparation
 
 Prepare the datasets under a common dataset root (for example, `datasets/`) using one of the following directory structures.
@@ -177,3 +187,9 @@ python src/FocalNet/predict_its.py \
 
 To evaluate another configuration, replace the script and checkpoint paths with the matching model–dataset pair from the table above. The evaluation script restores every image in the test split, saves the predictions under `dir_path`, and reports the average PSNR and SSIM scores.
 
+## Quantitative Results
+
+<p align="center">
+  <img src="assets/HNDiff_results.png" alt="Quantitative comparison on benchmark dehazing datasets" width="100%">
+</p>
+<p align="center"><em>Quantitative comparison on six benchmark dehazing datasets. The best results are highlighted in bold.</em></p>
