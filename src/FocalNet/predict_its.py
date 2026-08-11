@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 parent_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 sys.path.append(parent_dir)
 from dataloader import DehazeLoaderITS
-from FocalNet.model.FocalNetPriorV5 import FocalNetPriorV5
+from FocalNet.model.FocalNetPrior import FocalNetPriorV5
 from FocalNet.model.HazeDiffusionUnet import HazeDiffusion, HazeDiffusionV5
 from utils.utils import calc_psnr, calc_psnr_zero2one, same_seed, count_parameters, tensor2cv, AverageMeter, judge_and_remove_module_dict
 from pytorch_msssim import ssim
