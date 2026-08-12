@@ -18,13 +18,15 @@ HNDiff leverages the ASM inductive bias, progressively adding haze and noise in 
 ![Overview](assets/HNDiff_overview.png)
 Overview of Latent HNDiff. The framework starts by using an image encoder to extract latent priors from a hazy input. These priors undergo a haze-noise diffusion process to produce the diffused hazy and noisy representation $Z_T$. During the reverse process, dehazing and denoising are performed jointly by iteratively estimating both noise and haze residuals to recover clean priors $Z_0$. Lastly, the recovered priors are integrated into a dehazing backbone via the Feature Gating Module (FGM) to improve restoration quality.
 
+## Related Low-Level Vision Works
+
+You may also be interested in our previous work on low-level vision:
+
+- **BlurDM: A Blur Diffusion Model for Image Deblurring** — *NeurIPS 2025* · [Paper](https://jin-ting-he.github.io/Blur-Diffusion-Model/)
+
+- **Domain-adaptive Video Deblurring via Test-time Blurring** — *ECCV 2024* · [Paper](https://arxiv.org/abs/2407.09059)
 
 ## Citation
 ```
-@inproceedings{heblurdm,
-  title={HNDiff: Haze-Noise Diffusion for Image Dehazing},
-  author={He, Jin-Ting and Tsai, Fu-Jen and Peng, Yan-Tsung and Chen, Min-Hung and Lin, Chia-Wen and Lin, Yen-Yu},
-  booktitle={ECCV},
-  year={2026}
-}
+TODO
 ```
