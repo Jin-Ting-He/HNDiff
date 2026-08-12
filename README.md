@@ -1,9 +1,5 @@
 # HNDiff: Haze-Noise Diffusion for Image Dehazing (ECCV 2026)
 
-## Abstract
-
-<!-- TODO: Add the abstract here. -->
-
 <p align="center">
   <img src="assets/HNDiff_teaser.png" alt="Overview of the proposed HNDiff framework" width="100%">
 </p>
