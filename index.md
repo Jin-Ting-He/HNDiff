@@ -27,6 +27,13 @@ You may also be interested in our previous work on low-level vision:
 - **Domain-adaptive Video Deblurring via Test-time Blurring** — *ECCV 2024* · [Paper](https://arxiv.org/abs/2407.09059)
 
 ## Citation
-```
-TODO
+If you find HNDiff useful in your research, please cite our paper:
+
+```bibtex
+@inproceedings{he2026hndiff,
+  title     = {HNDiff: Haze-Noise Diffusion for Image Dehazing},
+  author    = {He, Jin-Ting and Tsai, Fu-Jen and Peng, Yan-Tsung and Chen, Min-Hung and Lin, Chia-Wen and Lin, Yen-Yu},
+  booktitle = {European Conference on Computer Vision (ECCV)},
+  year      = {2026}
+}
 ```

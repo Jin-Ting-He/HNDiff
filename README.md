@@ -188,6 +188,19 @@ To evaluate another configuration, replace the script and checkpoint paths with 
 </p>
 <p align="center"><em>Quantitative comparison on six benchmark dehazing datasets. The best results are highlighted in bold.</em></p>
 
+## Citation
+
+If you find HNDiff useful in your research, please cite our paper:
+
+```bibtex
+@inproceedings{he2026hndiff,
+  title     = {HNDiff: Haze-Noise Diffusion for Image Dehazing},
+  author    = {He, Jin-Ting and Tsai, Fu-Jen and Peng, Yan-Tsung and Chen, Min-Hung and Lin, Chia-Wen and Lin, Yen-Yu},
+  booktitle = {European Conference on Computer Vision (ECCV)},
+  year      = {2026}
+}
+```
+
 ## Related Low-Level Vision Works
 
 You may also be interested in our previous work on low-level vision:
