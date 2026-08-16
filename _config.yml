@@ -4,6 +4,9 @@ links:
   - label: Paper
     url: https://arxiv.org/abs/2608.10995
     badge: https://img.shields.io/badge/Paper-PDF-blue?style=for-the-badge
+  - label: Supplementary
+    url: https://drive.google.com/file/d/1Niao4k5XL-4Vm9QuJYgPOa-Xsgv337Wy/view?usp=sharing
+    badge: https://img.shields.io/badge/Supplementary-PDF-blue?style=for-the-badge
   - label: GitHub
     url: https://github.com/Jin-Ting-He/HNDiff
     badge: https://img.shields.io/badge/Code-GitHub-black?style=for-the-badge
