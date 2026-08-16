@@ -1,4 +1,6 @@
 # HNDiff: Haze-Noise Diffusion for Image Dehazing (ECCV 2026)
+[![paper](https://img.shields.io/badge/arXiv-Paper-<COLOR>.svg)](https://arxiv.org/abs/2608.10995)
+[![supplement](https://img.shields.io/badge/Supplementary-Material-red)](https://drive.google.com/file/d/1Niao4k5XL-4Vm9QuJYgPOa-Xsgv337Wy/view?usp=sharing)
 
 <p align="center">
   <img src="assets/HNDiff_teaser.png" alt="Overview of the proposed HNDiff framework" width="100%">
