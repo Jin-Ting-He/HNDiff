@@ -1,8 +1,6 @@
 # HNDiff: Haze-Noise Diffusion for Image Dehazing (ECCV 2026)
-
-## Abstract
-
-<!-- TODO: Add the abstract here. -->
+[![paper](https://img.shields.io/badge/arXiv-Paper-<COLOR>.svg)](https://arxiv.org/abs/2608.10995)
+[![supplement](https://img.shields.io/badge/Supplementary-Material-red)](https://drive.google.com/file/d/1Niao4k5XL-4Vm9QuJYgPOa-Xsgv337Wy/view?usp=sharing)
 
 <p align="center">
   <img src="assets/HNDiff_teaser.png" alt="Overview of the proposed HNDiff framework" width="100%">
@@ -129,11 +127,9 @@ We provide dataset-specific evaluation scripts for all supported restoration bac
 
 ### Pretrained Models
 
-Pretrained weights for every model–dataset combination will be available from Google Drive:
+Pretrained weights for every model–dataset combination are available from Google Drive:
 
-> **Download:** Google Drive link coming soon.
->
-> <!-- TODO: Replace the text above with the public Google Drive URL. -->
+> **Download:** [HNDiff Pretrained Models](https://drive.google.com/drive/folders/1FOXemD4AK2U71ADdBikSFGHD1q9A_FXq?usp=sharing)
 
 After downloading the weights, place or extract them under `weights/`. Each experiment requires two checkpoints: the restoration network specified by `model_path` and the haze-conditioned diffusion network specified by `model_dm_path`. A recommended layout is:
 
@@ -161,12 +157,10 @@ Select the directory corresponding to the desired backbone and run its dataset-s
 | --- | --- | --- | --- |
 | RESIDE Indoor (ITS) | `src/ConvIR/predict_its.py` | `src/FocalNet/predict_its.py` | `src/SGDN/predict_its.py` |
 | RESIDE Outdoor (OTS) | `src/ConvIR/predict_ots.py` | `src/FocalNet/predict_ots.py` | `src/SGDN/predict_ots.py` |
-| NH-HAZE | `src/ConvIR/predicit_nhhaze.py` | `src/FocalNet/predict_nhhaze.py` | `src/SGDN/predict_nhaze.py` |
-| Dense-HAZE | `src/ConvIR/predicit_densehaze.py` | `src/FocalNet/predict_densehaze.py` | `src/SGDN/predict_densehaze.py` |
-| O-HAZE | `src/ConvIR/predicit_ohaze.py` | `src/FocalNet/predict_ohaze.py` | `src/SGDN/predict_ohaze.py` |
+| NH-HAZE | `src/ConvIR/predict_nhhaze.py` | `src/FocalNet/predict_nhhaze.py` | `src/SGDN/predict_nhhaze.py` |
+| Dense-HAZE | `src/ConvIR/predict_densehaze.py` | `src/FocalNet/predict_densehaze.py` | `src/SGDN/predict_densehaze.py` |
+| O-HAZE | `src/ConvIR/predict_ohaze.py` | `src/FocalNet/predict_ohaze.py` | `src/SGDN/predict_ohaze.py` |
 | RW2AH | `src/ConvIR/predict_rw2ah.py` | `src/FocalNet/predict_rw2ah.py` | `src/SGDN/predict_rw2ah.py` |
-
-The filenames in this table match the files provided in the repository, including `predicit_*` and `predict_nhaze.py`.
 
 Before evaluation, set the following paths either in the selected script or through its command-line arguments:
 
@@ -193,3 +187,24 @@ To evaluate another configuration, replace the script and checkpoint paths with 
   <img src="assets/HNDiff_results.png" alt="Quantitative comparison on benchmark dehazing datasets" width="100%">
 </p>
 <p align="center"><em>Quantitative comparison on six benchmark dehazing datasets. The best results are highlighted in bold.</em></p>
+
+## Citation
+
+If you find HNDiff useful in your research, please cite our paper:
+
+```bibtex
+@inproceedings{he2026hndiff,
+  title     = {HNDiff: Haze-Noise Diffusion for Image Dehazing},
+  author    = {He, Jin-Ting and Tsai, Fu-Jen and Peng, Yan-Tsung and Chen, Min-Hung and Lin, Chia-Wen and Lin, Yen-Yu},
+  booktitle = {European Conference on Computer Vision (ECCV)},
+  year      = {2026}
+}
+```
+
+## Related Low-Level Vision Works
+
+You may also be interested in our previous work on low-level vision:
+
+- **BlurDM: A Blur Diffusion Model for Image Deblurring** — *NeurIPS 2025* · [Paper](https://jin-ting-he.github.io/Blur-Diffusion-Model/)
+
+- **Domain-adaptive Video Deblurring via Test-time Blurring** — *ECCV 2024* · [Paper](https://arxiv.org/abs/2407.09059)
