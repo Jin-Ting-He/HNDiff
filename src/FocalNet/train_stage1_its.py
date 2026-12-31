@@ -269,7 +269,6 @@ if __name__ == "__main__":
     parser.add_argument("--optimizer", default='adam', type=str)
     parser.add_argument("--criterion", default='l1+fft', type=str)
     parser.add_argument("--data_path", default='./datasets/reside-indoor', type= str)
-    parser.add_argument("--generate_path", default=None, type=str, nargs='+')
     parser.add_argument("--dir_path", default='./experiments/FocalNetPriorV5/reside-indoor/stage1', type=str)
     parser.add_argument("--model_name", default='FocalNetPriorV5', type=str)
     parser.add_argument("--model", default='FocalNetPriorV5', type=str, choices=['FocalNetPriorV5'])
